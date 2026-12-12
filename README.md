@@ -418,6 +418,21 @@ An Android application that helps users manage fitness goals, track nutrition, a
   <br />
   <img src="./1KGCT4H3J7LH.jpg" alt="Google AI Essentials Certificate" width="600" />
 </details>
+<h3>
+<img src="https://wikimedia.org" width="22" height="22" alt="Microsoft" align="center" />
+  &nbsp;Foundational C# with Microsoft
+</h3>
+
+<p>
+  <strong>Issued by:</strong> Microsoft (via FreeCodeCamp) &bull;
+  <strong>Credential ID:</strong> <a href="https://www.freecodecamp.org/certification/fcc-4c410d28-13d4-472b-a643-49afce386315/foundational-c-sharp-with-microsoft"><code>fcc-4c410d28-13d4-472b-a643-49afce386315-fcswm</code></a>
+</p>
+
+<details>
+  <summary>View Certificate</summary>
+  <br />
+  <img src="./1KGCT4H3J7LH.jpg" alt="Microsoft Certificate" width="600" />
+</details>
 
 ---
 
