@@ -142,184 +142,6 @@ I enjoy building complete systems — from designing the frontend experience to 
 
 ---
 
-# 🚀 Featured Projects
-
-## 🍽️ Mess Management System
-
-A management system designed for **400+ students, clerks, and administrators** to handle day-to-day university hostel operations, including meal fixing, bill management, and attendance tracking.
-
-### Key Engineering Features
-
-* 🏢 **Multi-tenant architecture** to maintain data isolation and privacy between hostels
-* 🔔 **Firebase push notifications** handled through background jobs
-* ⚡ **Queue-based notification system** to prevent background tasks from blocking critical services
-* 📡 **Offline support** using React Query caching
-* ✍️ **Fallback operations** allowing hostel administrators to manually manage attendance when the system is unavailable
-* 🔐 **Secure token storage on Android** for persistent authentication and automatic login
-
-> 🔒 The production system's source code cannot currently be made publicly available.
-
-**Technologies:** `React Native` · `Laravel` · `Firebase` · `Queues` · `Multi-Tenancy` · `React Query` · `Docker`
-
-<p>
-  <a href="https://github.com/Abdullah12389/mess-management-system/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hub.docker.com/r/abdullah12389/mess-management-system">
-    <img src="https://img.shields.io/badge/Docker_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  </a>
-  <a href="https://mess-management-system.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 💰 AI-Driven Finance Management System
-
-A financial management platform designed to help small startups track their **cash burn over time**.
-
-Users can define an initial balance, record credits and debits, and calculate their financial position over a selected period.
-
-### Key Engineering Features
-
-* ▲ Built and deployed as a **Next.js application**
-* 🔐 JWT-based authentication and persistent sessions
-* 📊 Financial data visualization using **Chart.js**
-* 👤 Supports usage before login while preventing unnecessary stale data from being permanently stored
-* 🧮 Tracks credits, debits, balances, and financial activity
-
-**Technologies:** `Next.js` · `JWT` · `Chart.js` · `Vercel`
-
-<p>
-  <a href="https://github.com/Abdullah12389/ai-driven-finance-management-system/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hub.docker.com/r/abdullah12389/ai-driven-finance-management-system">
-    <img src="https://img.shields.io/badge/Docker_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  </a>
-  <a href="https://ai-driven-finance-management-system.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 📋 Project Management System
-
-A collaborative web platform that allows teams to organize projects, create tasks, assign work, and track progress across a shared workspace.
-
-### Key Features
-
-* 👥 Multiple users can collaborate within a workspace
-* 📁 Project creation and management
-* 📝 Task creation and assignment
-* 🔄 Task status tracking
-* 🎯 Users can view and manage their assigned tasks
-
-**Technologies:** `Full-Stack Development` · `REST APIs` · `Database Management`
-
-<p>
-  <a href="https://github.com/Abdullah12389/project-management-system/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hub.docker.com/r/abdullah12389/project-management-system">
-    <img src="https://img.shields.io/badge/Docker_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  </a>
-  <a href="https://project-management-system.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## ₿ Bitcoin Price Predictor
-
-An AI-powered platform designed to predict and analyze Bitcoin prices using historical and real-time market data.
-
-The platform also includes a **chat-with-AI feature** that allows users to ask for Bitcoin analysis based on available news and historical information.
-
-### Key Features
-
-* 📈 AI-based Bitcoin price prediction
-* 🤖 Conversational AI for financial analysis
-* 📰 Analysis using news and historical market data
-* ⚡ Real-time financial data integration
-
-**Technologies:** `Python` · `Machine Learning` · `AI` · `Financial Data` · `Web Development`
-
-<p>
-  <a href="https://github.com/Abdullah12389/bitcoin-price-predictor/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hub.docker.com/r/abdullah12389/bitcoin-price-predictor">
-    <img src="https://img.shields.io/badge/Docker_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  </a>
-  <a href="https://bitcoin-price-predictor.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🛒 AI-Managed E-Commerce Platform
-
-An experimental e-commerce platform demonstrating practical applications of Artificial Intelligence within an online shopping experience.
-
-### AI Features
-
-* 🔎 AI-powered product search
-* 🎯 Product recommendation systems
-* ✍️ Next-word prediction for search queries
-* 🛡️ Harmful product detection using AI
-* 🧠 Intelligent automation within e-commerce workflows
-
-**Technologies:** `AI` · `Machine Learning` · `Full-Stack Development` · `Search Systems`
-
-<p>
-  <a href="https://github.com/Abdullah12389/ai-managed-ecommerce-website/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hub.docker.com/r/abdullah12389/ai-managed-ecommerce-website">
-    <img src="https://img.shields.io/badge/Docker_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  </a>
-  <a href="https://ai-managed-ecommerce-website.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 💪 Fitness Management Android App
-
-An Android application that helps users manage fitness goals, track nutrition, and maintain workout consistency through gamification.
-
-### Key Features
-
-* 🥗 Daily macro tracking
-* 🏋️ Workout and exercise tracking
-* 🔥 Gamified streak and achievement system
-* 👣 Daily step tracking
-* 🍽️ Manual food and exercise logging
-* 📖 Recipe creation and management
-* 🔎 Access to a large recipe library
-
-**Technologies:** `Kotlin` · `Android` · `Jetpack Compose`
-
-<p>
-  <a href="https://github.com/Abdullah12389/fitness-management-android-app/blob/main/README.md">
-    <img src="https://img.shields.io/badge/README-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hub.docker.com/r/abdullah12389/fitness-management-android-app">
-    <img src="https://img.shields.io/badge/Docker_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  </a>
-  <a href="https://fitness-management-android-app.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
 # 📊 GitHub Statistics
 
 <p align="center">
@@ -419,7 +241,8 @@ An Android application that helps users manage fitness goals, track nutrition, a
   <img src="./1KGCT4H3J7LH.jpg" alt="Google AI Essentials Certificate" width="600" />
 </details>
 <h3>
-<img src="https://wikimedia.org" width="22" height="22" alt="Microsoft" align="center" />
+<h3>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" width="22" height="22" alt="Microsoft" align="center" />
   &nbsp;Foundational C# with Microsoft
 </h3>
 
@@ -443,7 +266,6 @@ I'm always interested in discussing:
 * Artificial Intelligence & Generative AI
 * Backend Engineering & System Design
 * Distributed Systems
-* Mobile Development
 * Cloud Infrastructure & DevOps
 * Open Source
 * Interesting Software Products
